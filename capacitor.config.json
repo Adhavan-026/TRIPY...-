@@ -1,0 +1,9 @@
+{
+  "appId": "com.tripy.app",
+  "appName": "Tripy...",
+  "webDir": "www",
+  "server": {
+    "url": "https://smart-wanderer-dbb84541.base44.app",
+    "cleartext": true
+  }
+}
